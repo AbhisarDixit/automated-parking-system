@@ -16,6 +16,7 @@
     <packaging>pom</packaging>
     <modules>
         <module>user-service</module>
+        <module>parkingspot-service</module>
     </modules>
 
     <properties>
